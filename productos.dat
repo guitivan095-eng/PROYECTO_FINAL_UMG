@@ -1,0 +1,30 @@
+[
+    {
+        "id": 6,
+        "nombre": "DEPORADE",
+        "categoria": "bebida",
+        "precio": 20.0,
+        "stock": 200
+    },
+    {
+        "id": 7,
+        "nombre": "AGUA ",
+        "categoria": "bebida",
+        "precio": 10.0,
+        "stock": 200
+    },
+    {
+        "id": 8,
+        "nombre": "grapete",
+        "categoria": "bebida",
+        "precio": 7.0,
+        "stock": 200
+    },
+    {
+        "id": 9,
+        "nombre": "pepsi",
+        "categoria": "bebida",
+        "precio": 8.0,
+        "stock": 100
+    }
+]
